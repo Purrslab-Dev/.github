@@ -1,3 +1,3 @@
 # Purrslab Dev
 
-Purrslab의 개발 조직(Organization) GitHub입니다.
+Purrslab의 프로토타입 GitHub입니다.
